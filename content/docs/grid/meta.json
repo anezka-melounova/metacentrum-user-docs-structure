@@ -1,0 +1,18 @@
+{
+	"pages": [
+	"log-in",
+	"ssh-keys",
+	"kerberos",
+	"my-metacentrum",
+	"ondemand",
+	"quick-start",
+	"advanced-guide",
+	"computing",
+    	"data",
+	"software",
+	"support",
+	"faqs",
+	"tutorials"
+	]
+}
+
