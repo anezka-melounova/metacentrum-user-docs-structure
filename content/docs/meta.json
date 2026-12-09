@@ -1,17 +1,14 @@
 {
 	"pages": [
-	"welcome",
+	"overview",
     	"news",
 	"access",
 	"cloud",
 	"kubernetes",
-	"computing",
-	"data",
-	"software",
-	"graphical",
+	"grid",
+	"services",
 	"support",
-	"tutorials",
-	"related"
+	"tutorials"
 	]
 }
 
