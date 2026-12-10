@@ -1,17 +1,14 @@
 {
 	"pages": [
 	"log-in",
-	"ssh-keys",
-	"kerberos",
-	"my-metacentrum",
-	"ondemand",
 	"quick-start",
-	"advanced-guide",
+	"my-metaecntrum",
+	"ondemand",
+	"kerberos",
 	"computing",
-    	"data",
+	"gpu-comput",
 	"software",
-	"support",
-	"faqs",
+	"data",
 	"tutorials"
 	]
 }
