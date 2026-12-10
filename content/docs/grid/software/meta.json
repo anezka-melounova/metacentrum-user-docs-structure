@@ -1,15 +1,10 @@
 {
   "title": "Software",
   "pages": [
-    "alphabet",
-    "fields",
-    "search-soft",
-    "install-software",
-    "graphical-access",
-    "modules",
+    "all-software",
     "containers",
     "databases",
     "licenses",
-    "utilities"
+    "install-software"
   ]
 }

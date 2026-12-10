@@ -1,4 +1,8 @@
 {
-  "title": "Graphical interfaces",
-  "pages": [ "ondemand", "ondemand-app-development", "usegalaxy", "mddash" ]
+  "title": "Custom services",
+  "pages": [  "galaxy",
+	      "usegalaxy",
+	      "mddash",
+	      "collgs"
+  ]
 }
